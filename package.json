@@ -1,0 +1,29 @@
+{
+  "name": "doramagic-v4-video-production",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "doctor": "node scripts/check-environment.mjs",
+    "build": "npm run build:launch",
+    "build:launch": "node scripts/create-hyperframes-project.mjs --brief briefs/doramagic-v4-launch.json --out ../artifacts/video-production/doramagic-v4-launch --force",
+    "build:superpowers-wiki": "node scripts/create-human-wiki-video.mjs --project superpowers --out ../artifacts/video-production/superpowers-human-wiki-5min --force",
+    "build:superpowers-wiki-teacher": "node scripts/create-human-wiki-teacher-video.mjs --project superpowers --out ../artifacts/video-production/superpowers-human-wiki-teacher-5min --force",
+    "check:launch": "cd ../artifacts/video-production/doramagic-v4-launch && npm run check",
+    "check:superpowers-wiki": "cd ../artifacts/video-production/superpowers-human-wiki-5min && npm run check",
+    "check:superpowers-wiki-teacher": "cd ../artifacts/video-production/superpowers-human-wiki-teacher-5min && npm run check",
+    "preview:launch": "cd ../artifacts/video-production/doramagic-v4-launch && npm run dev",
+    "preview:superpowers-wiki": "cd ../artifacts/video-production/superpowers-human-wiki-5min && npm run dev",
+    "preview:superpowers-wiki-teacher": "cd ../artifacts/video-production/superpowers-human-wiki-teacher-5min && npm run dev",
+    "render:launch": "cd ../artifacts/video-production/doramagic-v4-launch && npm run render",
+    "render:launch:docker": "cd ../artifacts/video-production/doramagic-v4-launch && npm run render:docker",
+    "render:launch:docker-local": "cd ../artifacts/video-production/doramagic-v4-launch && npm run render:docker-local",
+    "tts:superpowers-wiki": "node scripts/generate-voiceover.mjs --project ../artifacts/video-production/superpowers-human-wiki-5min --voice Tingting --rate 292",
+    "tts:superpowers-wiki-teacher": "node scripts/generate-voiceover.mjs --project ../artifacts/video-production/superpowers-human-wiki-teacher-5min --voice Tingting --rate 153",
+    "render:superpowers-wiki:silent": "cd ../artifacts/video-production/superpowers-human-wiki-5min && npm run render:silent",
+    "render:superpowers-wiki-teacher:silent": "cd ../artifacts/video-production/superpowers-human-wiki-teacher-5min && npm run render:silent",
+    "mux:superpowers-wiki": "node scripts/mux-voiceover.mjs --project ../artifacts/video-production/superpowers-human-wiki-5min",
+    "mux:superpowers-wiki-teacher": "node scripts/mux-voiceover.mjs --project ../artifacts/video-production/superpowers-human-wiki-teacher-5min",
+    "render:superpowers-wiki": "npm run render:superpowers-wiki:silent && npm run mux:superpowers-wiki",
+    "render:superpowers-wiki-teacher": "npm run render:superpowers-wiki-teacher:silent && npm run mux:superpowers-wiki-teacher"
+  }
+}

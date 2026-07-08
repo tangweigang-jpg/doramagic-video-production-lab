@@ -1,0 +1,70 @@
+{
+  "slug": "doramagic-v4-launch",
+  "title": "AI capabilities are too many.",
+  "subtitle": "Doramagic helps your AI discover what is worth installing first.",
+  "durationSeconds": 20,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "language": "en",
+  "audience": [
+    "AI Builders",
+    "vibecoding beginners",
+    "agent power users"
+  ],
+  "cta": "Try the Prompt Preview before you install.",
+  "sourceFiles": [
+    "v-4/market/20260508_0023_codex_doramagic-launch-marketing-research.md",
+    "v-4/market/20260507_2326_codex_doramagic-free-marketing-research.md",
+    "v-4/worklogs/20260507_2352_codex_project-pack-compiler-agent.md",
+    "v-4/docs/research/20260506_2305_codex_v4_english-homepage-consumer-category-decision.md"
+  ],
+  "scenes": [
+    {
+      "id": "problem",
+      "start": 0,
+      "duration": 4,
+      "eyebrow": "Doramagic v-4",
+      "headline": "AI capabilities are too many.",
+      "body": "Your AI can use skills, MCP servers, prompts, workflows, and open-source tools. The hard question is what deserves to be installed.",
+      "callout": "Capability overload"
+    },
+    {
+      "id": "loop",
+      "start": 4,
+      "duration": 4,
+      "eyebrow": "Discovery Agent loop",
+      "headline": "Start from signals, not hype.",
+      "body": "Doramagic turns source signals into evidence, Project Hit Packets, downstream validation, and feedback.",
+      "callout": "signal -> evidence -> packet -> validation"
+    },
+    {
+      "id": "pack",
+      "start": 8,
+      "duration": 4,
+      "eyebrow": "Project Pack Compiler",
+      "headline": "A candidate becomes portable assets.",
+      "body": "Prompt Preview, Human Manual, AI Context Pack, Quick Start, and Boundary & Risk Card make the capability inspectable before install.",
+      "callout": "portable, reusable, verifiable"
+    },
+    {
+      "id": "trust",
+      "start": 12,
+      "duration": 4,
+      "eyebrow": "Trust gate",
+      "headline": "Try before install.",
+      "body": "If a pack still needs sandbox validation, the video should say that plainly. No fake success claims.",
+      "callout": "needs_sandbox_validation is not hidden"
+    },
+    {
+      "id": "cta",
+      "start": 16,
+      "duration": 4,
+      "eyebrow": "First production lane",
+      "headline": "Give your AI capabilities it can actually carry.",
+      "body": "Use Doramagic to find, inspect, preview, and package open-source AI capabilities.",
+      "callout": "Try the Prompt Preview first"
+    }
+  ]
+}
+
